@@ -1,0 +1,6 @@
+powershell
+bruteforce
+mimikatz
+lateral_movement
+registry_persistence
+unknown_behavior
